@@ -934,15 +934,15 @@ snakeHud();snakeDraw();
   const el=e.target.closest('[onclick]');
   if(!el)return;
   const code=el.getAttribute('onclick');
-  const match=code.match(/^\\s*([A-Za-z_$][\\w$]*)\\((.*)\\)\\s*;?\\s*$/);
+  const match=code.match(/^\s*([A-Za-z_$][\w$]*)\((.*)\)\s*;?\s*$/);
   if(!match)return;
   const name=match[1],raw=match[2].trim();
   const args=[];
   if(raw){
-   const re=/'((?:\\\\.|[^'])*)'|"((?:\\\\.|[^"])*)"|(-?\\d+(?:\\.\\d+)?)/g;
+   const re=/'((?:\\.|[^'])*)'|"((?:\\.|[^"])*)"|(-?\d+(?:\.\d+)?)/g;
    let part;
    while((part=re.exec(raw))!==null){
-    args.push(part[1]!==undefined?part[1].replace(/\\\\'/g,"'"):part[2]!==undefined?part[2]:Number(part[3]));
+    args.push(part[1]!==undefined?part[1].replace(/\\'/g,"'"):part[2]!==undefined?part[2]:Number(part[3]));
    }
   }
   if(typeof window[name]!=='function')return;
