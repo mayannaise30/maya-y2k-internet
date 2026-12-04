@@ -923,6 +923,15 @@ snakeHud();snakeDraw();
    const re=/'((?:\\.|[^'])*)'|"((?:\\.|[^"])*)"|(-?\d+(?:\.\d+)?)/g;let a;
    while((a=re.exec(raw))!==null)args.push(a[1]!==undefined?a[1].replace(/\\'/g,"'"):a[2]!==undefined?a[2]:Number(a[3]));
   }
+  if(name==='page' && args.length===1){
+   const target=document.getElementById(String(args[0]));
+   if(!target)return false;
+   document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));
+   target.classList.add('active');
+   window.scrollTo({top:0,behavior:'smooth'});
+   document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.getAttribute('onclick')===code));
+   return true;
+  }
   if(typeof window[name]!=='function')return false;
   window[name].apply(window,args);return true;
  };
