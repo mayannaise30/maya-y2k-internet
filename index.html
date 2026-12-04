@@ -810,6 +810,7 @@ document.addEventListener('keydown',e=>{if(document.getElementById('games')?.cla
 document.addEventListener('DOMContentLoaded',()=>{const c=document.getElementById('pongCanvas');if(c){c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();pongMove((e.clientY-r.top)*360/r.height)});c.addEventListener('pointerdown',e=>{const r=c.getBoundingClientRect();pongMove((e.clientY-r.top)*360/r.height)});pongReset()}petInitInteractions()});
 
 render();
+renderMusicPlaylist();
 if(document.getElementById('petStats'))petRender();
 if(document.getElementById('pongCanvas'))pongDraw();
 /* Crazy Eights */
