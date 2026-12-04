@@ -515,6 +515,9 @@ input,textarea,select{font-size:14px;line-height:1.45}
 .c8-note{text-align:center;font:12px monospace;padding:8px;background:#fff;border:1px dashed #829fc4;margin:8px 0}
 .c8-suits button{min-width:42px}
 @media(max-width:500px){.c8-hand{gap:3px}.c8-hand .c8-card{width:40px;height:62px;font-size:17px}}
+
+/* Clickable Y2K YouTube music player */
+.music-artist{font:inherit;cursor:pointer;width:100%;transition:transform .15s,box-shadow .15s}.music-artist:hover{transform:translateY(-3px);box-shadow:0 5px 12px #426b9b55}.music-artist:focus-visible,.music-track-button:focus-visible{outline:3px solid #245ca4;outline-offset:2px}.music-video-wrap{background:#07152c;padding:8px 10px 10px;border-top:2px ridge #d7e8ff}.music-video-wrap iframe{display:block;width:100%;height:230px;border:2px ridge #9ec8ff;background:#101d3b}.music-playlist-list{max-height:360px;overflow:auto}.music-track-button{display:flex;align-items:center;gap:9px;width:100%;padding:8px;border:0;border-bottom:1px solid #c2d1e2;background:transparent;text-align:left;color:#1c3454;font:inherit;cursor:pointer}.music-track-button:nth-child(even){background:#f7faff}.music-track-button:hover,.music-track-button.is-playing{background:#d6e9ff}.music-track-button.is-playing{box-shadow:inset 4px 0 #3679c9}.music-track-button span:last-child{display:flex;flex-direction:column;gap:2px}.music-track-button small{font-size:10px;color:#647994}.music-track-button .track-thumb{background-size:cover;background-position:center}.music-filter-reset{float:right;border:1px solid #7296c2;background:#f7fbff;color:#244b7b;padding:3px 7px;font-size:10px;cursor:pointer}.music-player-screen{grid-template-columns:minmax(110px,.65fr) minmax(160px,1.35fr)}@media(max-width:600px){.music-video-wrap iframe{height:205px}.music-player-screen{grid-template-columns:1fr}.wmp-feature-image{height:150px}}
 </style></head><body>
 <header><div class="brand">✦ MAYA'S MINI INTERNET ✦</div><div class="tiny">best viewed with a little sparkle · since whenever</div></header>
 <main>
@@ -535,32 +538,28 @@ input,textarea,select{font-size:14px;line-height:1.45}
 <div class="wmp-window">
   <div class="wmp-titlebar"><span>◉ Windows Media Player</span><span class="wmp-controls">－　□　×</span></div>
   <div class="wmp-menubar">File　 View　 Play　 Tools　 Help</div>
-  <div class="wmp-screen">
-    <div class="wmp-feature-image" role="img" aria-label="SZA artist photo"></div>
-    <div class="wmp-track-info"><strong>NOW IN MY ROTATION</strong><span>SZA · Normal Girl</span><small>MY MUSIC COLLECTION / 2000s PLAYER SKIN</small></div>
+  <div class="wmp-screen music-player-screen">
+    <div class="wmp-feature-image" id="musicCover" role="img" aria-label="Music artwork"></div>
+    <div class="wmp-track-info"><strong id="musicNowLabel">READY WHEN YOU ARE ✧</strong><span id="musicNowTitle">Choose a song below</span><small id="musicNowArtist">PRESS A TRACK TO START PLAYING</small></div>
   </div>
-  <div class="wmp-controlsbar"><span class="wmp-play">▶</span><span>◀◀</span><span>Ⅱ</span><span>▶▶</span><div class="wmp-progress"><i></i></div><span class="wmp-volume">━●━━</span></div>
-  <div class="wmp-status">VISUAL PLAYER · NO AUDIO · JUST THE VIBE</div>
+  <div class="music-video-wrap"><iframe id="youtubeMusicPlayer" title="YouTube music player" src="about:blank" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <div class="wmp-status" id="musicStatus">PICK A SONG FROM THE PLAYLIST OR CLICK AN ARTIST ✧</div>
 </div>
 <div class="panel">
   <h2>✦ ARTIST LIBRARY</h2>
   <p class="music-sub">click around your favorite artists — each one has their own little desktop tile.</p>
   <div class="music-artists">
-    <div class="music-artist"><div class="artist-cover pixel-cover" style="background-image:url(sza.png)"></div><strong>SZA</strong><small>Normal Girl · Broken Clocks · Nobody Gets Me</small></div>
-    <div class="music-artist"><div class="artist-cover pixel-cover" style="background-image:url(don-toliver.png)"></div><strong>DON TOLIVER</strong><small>Bandit · your Don corner</small></div>
-    <div class="music-artist"><div class="artist-cover pixel-cover" style="background-image:url(kanye-west.png)"></div><strong>KANYE WEST</strong><small>Ghost Town, Pt. 2</small></div>
-    <div class="music-artist"><div class="artist-cover pixel-cover" style="background-image:url(daniel-caesar.png)"></div><strong>DANIEL CAESAR</strong><small>Japanese Denim</small></div>
-    <div class="music-artist"><div class="artist-cover pixel-cover" style="background-image:url(bryant-barnes.png)"></div><strong>BRYANT BARNES</strong><small>Apollo · Juliet</small></div>
+    <button class="music-artist" onclick="filterMusicArtist('SZA')"><div class="artist-cover pixel-cover" style="background-image:url(sza.png)"></div><strong>SZA</strong><small>Normal Girl · Broken Clocks · Nobody Gets Me</small></button>
+    <button class="music-artist" onclick="filterMusicArtist('Don Toliver')"><div class="artist-cover pixel-cover" style="background-image:url(don-toliver.png)"></div><strong>DON TOLIVER</strong><small>Bandit</small></button>
+    <button class="music-artist" onclick="filterMusicArtist('Kanye West')"><div class="artist-cover pixel-cover" style="background-image:url(kanye-west.png)"></div><strong>KANYE WEST</strong><small>Ghost Town, Pt. 2</small></button>
+    <button class="music-artist" onclick="filterMusicArtist('Daniel Caesar')"><div class="artist-cover pixel-cover" style="background-image:url(daniel-caesar.png)"></div><strong>DANIEL CAESAR</strong><small>Japanese Denim</small></button>
+    <button class="music-artist" onclick="filterMusicArtist('Bryant Barnes')"><div class="artist-cover pixel-cover" style="background-image:url(bryant-barnes.png)"></div><strong>BRYANT BARNES</strong><small>Apollo · Juliet</small></button>
   </div>
 </div>
 <div class="music-lower">
   <div class="wmp-playlist">
-    <div class="playlist-title">♫ PLAYLIST EXPLORER</div>
-    <div class="playlist-track"><span class="track-thumb" style="background-image:url(sza.png)"></span><span><b>Normal Girl</b><small>SZA</small></span></div>
-    <div class="playlist-track"><span class="track-thumb" style="background-image:url(sza.png)"></span><span><b>Broken Clocks</b><small>SZA</small></span></div>
-    <div class="playlist-track"><span class="track-thumb" style="background-image:url(kanye-west.png)"></span><span><b>Ghost Town, Pt. 2</b><small>Kanye West</small></span></div>
-    <div class="playlist-track"><span class="track-thumb" style="background-image:url(daniel-caesar.png)"></span><span><b>Japanese Denim</b><small>Daniel Caesar</small></span></div>
-    <div class="playlist-track"><span class="track-thumb" style="background-image:url(bryant-barnes.png)"></span><span><b>Apollo</b><small>Bryant Barnes</small></span></div>
+    <div class="playlist-title">♫ PLAYLIST EXPLORER <button class="music-filter-reset" onclick="filterMusicArtist('all')">SHOW ALL</button></div>
+    <div id="musicPlaylist" class="music-playlist-list"></div>
   </div>
   <div class="panel music-create"><h2>♫ MAKE YOUR OWN PLAYLIST</h2><input id="plname" placeholder="playlist name"><input id="plmood" placeholder="vibe / mood"><textarea id="plsongs" placeholder="songs, one per line..."></textarea><button onclick="playlist()">create playlist</button><div id="playlists"></div></div>
 </div>
@@ -638,6 +637,36 @@ input,textarea,select{font-size:14px;line-height:1.45}
 <footer>made of daydreams, pixels & icy blue glitter ✧<br><button onclick="backup()">export my data</button><button onclick="resetSite()">reset saved site data</button><p>Your edits are saved in this browser. Photos stay local to this browser/device.</p></footer>
 </main><div id="toast"></div>
 <script>
+const MUSIC_TRACKS=[
+ {title:'Normal Girl',artist:'SZA',cover:'sza.png',video:'_R2LiwXtuLQ'},
+ {title:'Broken Clocks',artist:'SZA',cover:'sza.png',video:'0Exxu8lsGYE'},
+ {title:'Nobody Gets Me',artist:'SZA',cover:'sza.png',video:'7frfkBdV0-w'},
+ {title:'Bandit',artist:'Don Toliver',cover:'don-toliver.png',video:'FauDn2LkeQ4'},
+ {title:'Ghost Town, Pt. 2 (Freeee)',artist:'Kanye West · KIDS SEE GHOSTS',filterArtist:'Kanye West',cover:'kanye-west.png',video:'5BzP_M6fOQc'},
+ {title:'Japanese Denim',artist:'Daniel Caesar',cover:'daniel-caesar.png',video:'4MXruqqZb8Q'},
+ {title:'Apollo',artist:'Bryant Barnes',cover:'bryant-barnes.png',video:'SqTx73r21k0'},
+ {title:'Juliet',artist:'JVKE · Emilio Piano · Bryant Barnes',filterArtist:'Bryant Barnes',cover:'bryant-barnes.png',video:'kX_M4Sm4BoY'}
+];
+let musicFilter='all',currentMusicIndex=-1;
+function renderMusicPlaylist(){
+ const list=document.getElementById('musicPlaylist');if(!list)return;
+ const visible=MUSIC_TRACKS.map((t,i)=>({...t,index:i})).filter(t=>musicFilter==='all'||(t.filterArtist||t.artist).includes(musicFilter));
+ list.innerHTML=visible.map(t=>'<button class="music-track-button '+(currentMusicIndex===t.index?'is-playing':'')+'" onclick="playMusicTrack('+t.index+')"><span class="track-thumb" style="background-image:url('+t.cover+')"></span><span><b>'+t.title+'</b><small>'+t.artist+'</small></span></button>').join('');
+}
+function filterMusicArtist(artist){musicFilter=artist;renderMusicPlaylist();const status=document.getElementById('musicStatus');if(status)status.textContent=artist==='all'?'SHOWING ALL SONGS ✧':'SHOWING '+artist.toUpperCase()+' TRACKS ✧';}
+function playMusicTrack(index){
+ const t=MUSIC_TRACKS[index];if(!t)return;currentMusicIndex=index;
+ const player=document.getElementById('youtubeMusicPlayer');
+ player.src='https://www.youtube-nocookie.com/embed/'+t.video+'?autoplay=1&rel=0&modestbranding=1';
+ document.getElementById('musicNowLabel').textContent='NOW PLAYING ♫';
+ document.getElementById('musicNowTitle').textContent=t.title;
+ document.getElementById('musicNowArtist').textContent=t.artist.toUpperCase();
+ document.getElementById('musicCover').style.backgroundImage='linear-gradient(0deg,#061b45aa,transparent 45%),url('+t.cover+')';
+ document.getElementById('musicCover').setAttribute('aria-label',t.title+' artwork');
+ document.getElementById('musicStatus').textContent='PLAYING THROUGH YOUTUBE · SELECT ANOTHER TRACK TO SWITCH ✧';
+ renderMusicPlaylist();
+}
+
 const WORDS=[['Ethereal','delicate, light, or otherworldly'],['Halcyon','calm, peaceful, and happy'],['Sonder','realizing others have lives as vivid as your own'],['Solace','comfort during sadness or difficulty'],['Ineffable','too special to be expressed in words'],['Melancholy','a thoughtful, gentle sadness'],['Euphoria','intense happiness'],['Vellichor','the wistful atmosphere of old bookstores'],['Serendipity','finding something good by chance'],['Reverie','a pleasant daydream'],['Aureate','golden or beautifully elaborate'],['Gossamer','very light, delicate, and airy'],['Apricity','the warmth of the sun in winter'],['Susurrus','a soft whispering or rustling sound'],['Nocturne','music inspired by night'],['Amaranthine','everlasting or unfading'],['Quintessential','the most perfect example'],['Evanescent','quickly fading or disappearing'],['Incandescent','glowing with heat or light'],['Resplendent','brightly shining or impressive'],['Psithurism','wind moving through leaves'],['Elysian','beautiful, peaceful, or blissful'],['Pulchritude','beauty'],['Euphony','a pleasing sound'],['Sublime','awe-inspiring or extraordinary'],['Muliebrity','qualities traditionally associated with womanhood']];
 const KEY='mayaMiniInternet_v1';let D={};try{D=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}const save=()=>localStorage.setItem(KEY,JSON.stringify(D)),v=id=>document.getElementById(id).value,esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function page(id){document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');scrollTo({top:0,behavior:'smooth'})}function msg(s){let t=document.getElementById('toast');t.textContent=s;t.style.display='block';setTimeout(()=>t.style.display='none',2000)}
