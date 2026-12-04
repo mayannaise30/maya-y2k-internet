@@ -674,8 +674,10 @@ function playMusicTrack(index){
  document.getElementById('musicNowLabel').textContent='NOW PLAYING ♫';
  document.getElementById('musicNowTitle').textContent=t.title;
  document.getElementById('musicNowArtist').textContent=t.artist.toUpperCase();
- document.getElementById('musicCover').style.backgroundImage='linear-gradient(0deg,#061b45aa,transparent 45%),url('+t.cover+')';
- document.getElementById('musicCover').setAttribute('aria-label',t.title+' artwork');
+ const cover=document.getElementById('musicCover');
+ cover.style.background='linear-gradient(0deg,#061b45aa,transparent 45%),url("'+t.cover+'") center center / cover no-repeat';
+ cover.dataset.artist=t.filterArtist||t.artist;
+ cover.setAttribute('aria-label',(t.filterArtist||t.artist)+' artwork for '+t.title);
  document.getElementById('musicStatus').textContent='PLAYING THROUGH YOUTUBE · SELECT ANOTHER TRACK TO SWITCH ✧';
  renderMusicPlaylist();
 }
