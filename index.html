@@ -927,6 +927,34 @@ snakeHud();snakeDraw();
   });
   window.scrollTo(0,0);
  },true);
+
+ /* Keep all the site's other inline buttons working, including dynamically
+    generated music tracks and artist filters. */
+ document.addEventListener('click',function(e){
+  const el=e.target.closest('[onclick]');
+  if(!el)return;
+  const code=el.getAttribute('onclick');
+  const match=code.match(/^\\s*([A-Za-z_$][\\w$]*)\\((.*)\\)\\s*;?\\s*$/);
+  if(!match)return;
+  const name=match[1],raw=match[2].trim();
+  const args=[];
+  if(raw){
+   const re=/'((?:\\\\.|[^'])*)'|"((?:\\\\.|[^"])*)"|(-?\\d+(?:\\.\\d+)?)/g;
+   let part;
+   while((part=re.exec(raw))!==null){
+    args.push(part[1]!==undefined?part[1].replace(/\\\\'/g,"'"):part[2]!==undefined?part[2]:Number(part[3]));
+   }
+  }
+  if(typeof window[name]!=='function')return;
+  e.preventDefault();
+  e.stopImmediatePropagation();
+  try{window[name].apply(window,args)}
+  catch(err){
+   console.error('Site button error:',err);
+   const toast=document.getElementById('toast');
+   if(toast){toast.textContent='That button hit an error. Please try again.';toast.style.display='block'}
+  }
+ },true);
 })();
 </script>
 
