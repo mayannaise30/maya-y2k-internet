@@ -585,6 +585,21 @@ input,textarea,select{font-size:14px;line-height:1.45}
 .imaya-highlights .photo-thumb{grid-row:1/3;width:88px;height:58px;margin:0;object-fit:cover}
 .imaya-highlights .tile strong{font-size:11px}
 .imaya-highlights .tile small{margin:2px 0 0;font-size:9px}
+
+/* Five-color genre palette from the user's swatch */
+.watch-genre.genre-blue{--genre-color:#327ce9;--genre-soft:#e8f0ff}
+.watch-genre.genre-purple{--genre-color:#9f0ae4;--genre-soft:#f4e7fc}
+.watch-genre.genre-magenta{--genre-color:#de1fbd;--genre-soft:#fdeafa}
+.watch-genre.genre-pink{--genre-color:#f1677f;--genre-soft:#fff0f2}
+.watch-genre.genre-yellow{--genre-color:#efe894;--genre-soft:#fffde4}
+.watch-genre[class*="genre-"]{border-left:5px solid var(--genre-color)}
+.watch-genre[class*="genre-"]>summary{background:var(--genre-soft);border-left:0}
+.watch-genre[class*="genre-"]>summary span{color:var(--genre-color)}
+.imaya-highlights .imaya-top-group .tile.genre-blue{border-left:4px solid #327ce9;background:linear-gradient(135deg,#f4f8ff,#e8f0ff)}
+.imaya-highlights .imaya-top-group .tile.genre-purple{border-left:4px solid #9f0ae4;background:linear-gradient(135deg,#fbf5ff,#f4e7fc)}
+.imaya-highlights .imaya-top-group .tile.genre-magenta{border-left:4px solid #de1fbd;background:linear-gradient(135deg,#fff6fd,#fdeafa)}
+.imaya-highlights .imaya-top-group .tile.genre-pink{border-left:4px solid #f1677f;background:linear-gradient(135deg,#fff7f8,#fff0f2)}
+.imaya-highlights .imaya-top-group .tile.genre-yellow{border-left:4px solid #d6c94f;background:linear-gradient(135deg,#fffef2,#fffde4)}
 /* Compact horizontal top-picks shelves */
 .imaya-highlights .imaya-top-group .grid{
   display:flex;
@@ -713,44 +728,44 @@ input,textarea,select{font-size:14px;line-height:1.45}
       <div class="imaya-top-group">
         <h4>🎬 TOP MOVIES <span>10 PICKS</span></h4>
         <div class="grid">
-          <div class="tile"><strong>Scream</strong><small>Horror · My Top 5</small></div>
-          <div class="tile"><strong>Final Destination</strong><small>Horror · My Top 5</small></div>
-          <div class="tile"><strong>Saw</strong><small>Horror · My Top 5</small></div>
-          <div class="tile"><strong>The Black Phone</strong><small>Horror · My Top 5</small></div>
-          <div class="tile"><strong>It</strong><small>Horror · My Top 5</small></div>
-          <div class="tile"><strong>Bring It On</strong><small>Teen Comedy / Coming-of-Age · My Top 3</small></div>
-          <div class="tile"><strong>White Chicks</strong><small>Teen Comedy / Coming-of-Age · My Top 3</small></div>
-          <div class="tile"><strong>Clueless</strong><small>Teen Comedy / Coming-of-Age · My Top 3</small></div>
-          <div class="tile"><strong>The Hunger Games series</strong><small>Sci-Fi / Dystopian · My Top 1</small></div>
-          <div class="tile"><strong>The Twilight Saga</strong><small>Fantasy / Romance · My Top 1</small></div>
+          <div class="tile genre-blue"><strong>Scream<\/strong><small>Horror · My Top 5</small></div>
+          <div class="tile genre-blue"><strong>Final Destination<\/strong><small>Horror · My Top 5</small></div>
+          <div class="tile genre-blue"><strong>Saw<\/strong><small>Horror · My Top 5</small></div>
+          <div class="tile genre-blue"><strong>The Black Phone<\/strong><small>Horror · My Top 5</small></div>
+          <div class="tile genre-blue"><strong>It<\/strong><small>Horror · My Top 5</small></div>
+          <div class="tile genre-pink"><strong>Bring It On<\/strong><small>Teen Comedy / Coming-of-Age · My Top 3</small></div>
+          <div class="tile genre-pink"><strong>White Chicks<\/strong><small>Teen Comedy / Coming-of-Age · My Top 3</small></div>
+          <div class="tile genre-pink"><strong>Clueless<\/strong><small>Teen Comedy / Coming-of-Age · My Top 3</small></div>
+          <div class="tile genre-purple"><strong>The Hunger Games series<\/strong><small>Sci-Fi / Dystopian · My Top 1</small></div>
+          <div class="tile genre-magenta"><strong>The Twilight Saga<\/strong><small>Fantasy / Romance · My Top 1</small></div>
         </div>
       </div>
       <div class="imaya-top-group">
         <h4>📺 TOP TV SHOWS <span>23 PICKS</span></h4>
         <div class="grid">
-          <div class="tile"><strong>America's Next Top Model</strong><small>Reality Competition · My Top 5</small></div>
-          <div class="tile"><strong>Project Runway</strong><small>Reality Competition · My Top 5</small></div>
-          <div class="tile"><strong>Dance Moms</strong><small>Reality Competition · My Top 5</small></div>
-          <div class="tile"><strong>Big Brother</strong><small>Reality Competition · My Top 5</small></div>
-          <div class="tile"><strong>The Challenge</strong><small>Reality Competition · My Top 5</small></div>
-          <div class="tile"><strong>The Kardashians</strong><small>Celebrity / Reality · My Top 1</small></div>
-          <div class="tile"><strong>Ginny &amp; Georgia</strong><small>Teen Drama / Romance · My Top 3</small></div>
-          <div class="tile"><strong>Outer Banks</strong><small>Teen Drama / Romance · My Top 3</small></div>
-          <div class="tile"><strong>My Life with the Walter Boys</strong><small>Teen Drama / Romance · My Top 3</small></div>
-          <div class="tile"><strong>Wednesday</strong><small>Teen Mystery / Supernatural · My Top 2</small></div>
-          <div class="tile"><strong>Teen Wolf</strong><small>Teen Mystery / Supernatural · My Top 2</small></div>
-          <div class="tile"><strong>American Horror Story</strong><small>Horror / Sci-Fi / Thriller · My Top 4</small></div>
-          <div class="tile"><strong>The Last of Us</strong><small>Horror / Sci-Fi / Thriller · My Top 4</small></div>
-          <div class="tile"><strong>Alien: Earth</strong><small>Horror / Sci-Fi / Thriller · My Top 4</small></div>
-          <div class="tile"><strong>The Body</strong><small>Horror / Sci-Fi / Thriller · My Top 4</small></div>
-          <div class="tile"><strong>Black-ish</strong><small>Family Sitcoms · My Top 3</small></div>
-          <div class="tile"><strong>Grown-ish</strong><small>Family Sitcoms · My Top 3</small></div>
-          <div class="tile"><strong>Fresh Off the Boat</strong><small>Family Sitcoms · My Top 3</small></div>
-          <div class="tile"><strong>Modern Family</strong><small>Comedy Sitcoms · My Top 3</small></div>
-          <div class="tile"><strong>Everybody Hates Chris</strong><small>Comedy Sitcoms · My Top 3</small></div>
-          <div class="tile"><strong>Abbott Elementary</strong><small>Comedy Sitcoms · My Top 3</small></div>
-          <div class="tile"><strong>The Simpsons</strong><small>Animated Comedy · My Top 2</small></div>
-          <div class="tile"><strong>The Great North</strong><small>Animated Comedy · My Top 2</small></div>
+          <div class="tile genre-yellow"><strong>America's Next Top Model<\/strong><small>Reality Competition · My Top 5</small></div>
+          <div class="tile genre-yellow"><strong>Project Runway<\/strong><small>Reality Competition · My Top 5</small></div>
+          <div class="tile genre-yellow"><strong>Dance Moms<\/strong><small>Reality Competition · My Top 5</small></div>
+          <div class="tile genre-yellow"><strong>Big Brother<\/strong><small>Reality Competition · My Top 5</small></div>
+          <div class="tile genre-yellow"><strong>The Challenge<\/strong><small>Reality Competition · My Top 5</small></div>
+          <div class="tile genre-yellow"><strong>The Kardashians<\/strong><small>Celebrity / Reality · My Top 1</small></div>
+          <div class="tile genre-magenta"><strong>Ginny &amp; Georgia<\/strong><small>Teen Drama / Romance · My Top 3</small></div>
+          <div class="tile genre-magenta"><strong>Outer Banks<\/strong><small>Teen Drama / Romance · My Top 3</small></div>
+          <div class="tile genre-magenta"><strong>My Life with the Walter Boys<\/strong><small>Teen Drama / Romance · My Top 3</small></div>
+          <div class="tile genre-purple"><strong>Wednesday<\/strong><small>Teen Mystery / Supernatural · My Top 2</small></div>
+          <div class="tile genre-purple"><strong>Teen Wolf<\/strong><small>Teen Mystery / Supernatural · My Top 2</small></div>
+          <div class="tile genre-purple"><strong>American Horror Story<\/strong><small>Horror / Sci-Fi / Thriller · My Top 4</small></div>
+          <div class="tile genre-purple"><strong>The Last of Us<\/strong><small>Horror / Sci-Fi / Thriller · My Top 4</small></div>
+          <div class="tile genre-purple"><strong>Alien: Earth<\/strong><small>Horror / Sci-Fi / Thriller · My Top 4</small></div>
+          <div class="tile genre-purple"><strong>The Body<\/strong><small>Horror / Sci-Fi / Thriller · My Top 4</small></div>
+          <div class="tile genre-yellow"><strong>Black-ish<\/strong><small>Family Sitcoms · My Top 3</small></div>
+          <div class="tile genre-yellow"><strong>Grown-ish<\/strong><small>Family Sitcoms · My Top 3</small></div>
+          <div class="tile genre-yellow"><strong>Fresh Off the Boat<\/strong><small>Family Sitcoms · My Top 3</small></div>
+          <div class="tile genre-pink"><strong>Modern Family<\/strong><small>Comedy Sitcoms · My Top 3</small></div>
+          <div class="tile genre-pink"><strong>Everybody Hates Chris<\/strong><small>Comedy Sitcoms · My Top 3</small></div>
+          <div class="tile genre-pink"><strong>Abbott Elementary<\/strong><small>Comedy Sitcoms · My Top 3</small></div>
+          <div class="tile genre-yellow"><strong>The Simpsons<\/strong><small>Animated Comedy · My Top 2</small></div>
+          <div class="tile genre-yellow"><strong>The Great North<\/strong><small>Animated Comedy · My Top 2</small></div>
         </div>
       </div>
     </div>
@@ -760,12 +775,12 @@ input,textarea,select{font-size:14px;line-height:1.45}
   <div class="watch-vault-jump"><a href="#vault-movies">↓ MOVIES</a><a href="#vault-shows">↓ TV SHOWS</a></div>
   <section id="vault-movies" class="vault-media-section">
     <h3 class="vault-section-title">🎬 MOVIES</h3>
-    <details class="watch-genre"><summary>Horror <span>MY TOP 5</span></summary>
+    <details class="watch-genre genre-blue"><summary>Horror <span>MY TOP 5</span></summary>
       <div class="watch-category"><h4>I Personally Recommend</h4><ul><li>Scream</li><li>The Black Phone</li><li>Us</li><li>It</li></ul></div>
       <div class="watch-category top-picks"><h4>My Top 5</h4><ol><li>Scream</li><li>Final Destination</li><li>Saw</li><li>The Black Phone</li><li>It</li></ol></div>
       <div class="watch-category"><h4>Don't Recommend</h4><ul><li>Halloween</li><li>The Conjuring</li></ul></div>
     </details>
-    <details class="watch-genre"><summary>Teen Comedy / Coming-of-Age <span>MY TOP 3</span></summary>
+    <details class="watch-genre genre-pink"><summary>Teen Comedy / Coming-of-Age <span>MY TOP 3</span></summary>
       <div class="watch-category"><h4>I Personally Recommend</h4><ul><li>Bring It On</li><li>White Chicks</li></ul></div>
       <div class="watch-category top-picks"><h4>My Top 3</h4><ol><li>Bring It On</li><li>White Chicks</li><li>Clueless</li></ol></div>
       <div class="watch-category"><h4>Don't Recommend</h4><ul><li>Freaky Friday</li></ul></div>
@@ -773,43 +788,43 @@ input,textarea,select{font-size:14px;line-height:1.45}
   </section>
   <section id="vault-shows" class="vault-media-section">
     <h3 class="vault-section-title">📺 TV SHOWS</h3>
-    <details class="watch-genre"><summary>Reality Competition <span>MY TOP 5</span></summary>
+    <details class="watch-genre genre-yellow"><summary>Reality Competition <span>MY TOP 5</span></summary>
       <div class="watch-category"><h4>I Personally Recommend</h4><ul><li>America's Next Top Model</li><li>Project Runway</li><li>Dance Moms</li></ul></div>
       <div class="watch-category top-picks"><h4>My Top 5</h4><ol><li>America's Next Top Model</li><li>Project Runway</li><li>Dance Moms</li><li>Big Brother</li><li>The Challenge</li></ol></div>
       <div class="watch-category"><h4>Continue Watching</h4><ul><li>Big Brother</li><li>The Challenge</li><li>Survivor</li><li>The Amazing Race</li></ul></div>
       <div class="watch-category"><h4>Don't Recommend</h4><ul><li>The Circle</li></ul></div>
     </details>
-    <details class="watch-genre"><summary>Teen Drama / Romance <span>MY TOP 3</span></summary>
+    <details class="watch-genre genre-magenta"><summary>Teen Drama / Romance <span>MY TOP 3</span></summary>
       <div class="watch-category"><h4>I Personally Recommend</h4><ul><li>Outer Banks</li><li>Ginny &amp; Georgia</li></ul></div>
       <div class="watch-category top-picks"><h4>My Top 3</h4><ol><li>Ginny &amp; Georgia</li><li>Outer Banks</li><li>My Life with the Walter Boys</li></ol></div>
       <div class="watch-category"><h4>Continue Watching</h4><ul><li>My Life with the Walter Boys</li><li>Outer Banks</li><li>Ginny &amp; Georgia</li><li>XO, Kitty</li></ul></div>
       <div class="watch-category"><h4>Don't Recommend</h4><ul><li>XO, Kitty</li></ul></div>
     </details>
-    <details class="watch-genre"><summary>Horror / Sci-Fi / Thriller <span>MY TOP 4</span></summary>
+    <details class="watch-genre genre-purple"><summary>Horror / Sci-Fi / Thriller <span>MY TOP 4</span></summary>
       <div class="watch-category"><h4>I Personally Recommend</h4><ul><li>Alien: Earth</li><li>The Body</li><li>The Last of Us</li><li>American Horror Story</li></ul></div>
       <div class="watch-category top-picks"><h4>My Top 4</h4><ol><li>American Horror Story</li><li>The Last of Us</li><li>Alien: Earth</li><li>The Body</li></ol></div>
       <div class="watch-category"><h4>Continue Watching</h4><ul><li>Alien: Earth</li><li>The Body</li><li>American Horror Story</li></ul></div>
       <div class="watch-category"><h4>Don't Recommend</h4><ul><li>American Horror Story</li></ul></div>
     </details>
-    <details class="watch-genre"><summary>Family Sitcoms <span>MY TOP 3</span></summary>
+    <details class="watch-genre genre-yellow"><summary>Family Sitcoms <span>MY TOP 3</span></summary>
       <div class="watch-category"><h4>I Personally Recommend</h4><ul><li>Black-ish</li><li>Fresh Off the Boat</li><li>Grown-ish</li></ul></div>
       <div class="watch-category top-picks"><h4>My Top 3</h4><ol><li>Black-ish</li><li>Grown-ish</li><li>Fresh Off the Boat</li></ol></div>
       <div class="watch-category"><h4>Continue Watching</h4><ul><li>Grown-ish</li></ul></div>
       <div class="watch-category"><h4>Don't Recommend</h4><ul><li>That's So Raven</li><li>Jessie</li><li>Liv and Maddie</li></ul></div>
     </details>
-    <details class="watch-genre"><summary>Comedy Sitcoms <span>MY TOP 3</span></summary>
+    <details class="watch-genre genre-pink"><summary>Comedy Sitcoms <span>MY TOP 3</span></summary>
       <div class="watch-category"><h4>I Personally Recommend</h4><ul><li>Modern Family</li><li>Everybody Hates Chris</li><li>Abbott Elementary</li></ul></div>
       <div class="watch-category top-picks"><h4>My Top 3</h4><ol><li>Modern Family</li><li>Everybody Hates Chris</li><li>Abbott Elementary</li></ol></div>
       <div class="watch-category"><h4>Continue Watching</h4><ul><li>Modern Family</li><li>Abbott Elementary</li></ul></div>
       <div class="watch-category"><h4>Don't Recommend</h4><p class="vault-none">No titles selected</p></div>
     </details>
-    <details class="watch-genre"><summary>Animated Comedy <span>MY TOP 2</span></summary>
+    <details class="watch-genre genre-yellow"><summary>Animated Comedy <span>MY TOP 2</span></summary>
       <div class="watch-category"><h4>I Personally Recommend</h4><ul><li>The Great North</li><li>The Simpsons</li></ul></div>
       <div class="watch-category top-picks"><h4>My Top 2</h4><ol><li>The Simpsons</li><li>The Great North</li></ol></div>
       <div class="watch-category"><h4>Continue Watching</h4><ul><li>The Simpsons</li><li>Bob's Burgers</li><li>The Great North</li></ul></div>
       <div class="watch-category"><h4>Don't Recommend</h4><ul><li>Bob's Burgers</li></ul></div>
     </details>
-    <details class="watch-genre"><summary>Teen Mystery / Supernatural <span>MY TOP 2</span></summary>
+    <details class="watch-genre genre-purple"><summary>Teen Mystery / Supernatural <span>MY TOP 2</span></summary>
       <div class="watch-category"><h4>I Personally Recommend</h4><ul><li>Wednesday</li><li>Teen Wolf</li></ul></div>
       <div class="watch-category top-picks"><h4>My Top 2</h4><ol><li>Wednesday</li><li>Teen Wolf</li></ol></div>
       <div class="watch-category"><h4>Continue Watching</h4><ul><li>Teen Wolf</li></ul></div>
