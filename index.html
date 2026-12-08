@@ -1056,10 +1056,97 @@ input,textarea,select{font-size:14px;line-height:1.45}
   .page:not(#tv) .panel h2{margin:-10px -10px 9px!important}
 }
 
+
+/* Homepage masthead matches the iMaya.com Watch Vault portal */
+header{
+  background:linear-gradient(90deg,#b8d84d 0%,#d9e86e 48%,#a9c33c 100%)!important;
+  border-bottom:2px solid #899d35!important;
+  box-shadow:0 2px 0 #f5f0a2!important;
+  padding:9px 4%!important;
+}
+header .brand{
+  color:#fff!important;
+  font:900 17px Arial,Helvetica,sans-serif!important;
+  letter-spacing:1px!important;
+  text-shadow:1px 2px 0 #7d9634!important;
+}
+header .tiny{
+  color:#66752f!important;
+  font:8px Arial,Helvetica,sans-serif!important;
+  letter-spacing:1.2px!important;
+}
+.hero{
+  max-width:1100px!important;
+  min-height:235px!important;
+  text-align:left!important;
+  padding:34px clamp(20px,4vw,42px)!important;
+  border:4px solid #fff!important;
+  border-radius:0!important;
+  outline:1px solid #aebbd1!important;
+  background-color:#f8f9fc!important;
+  background-image:radial-gradient(circle,#a9c0df 2.7px,transparent 3.2px)!important;
+  background-size:13px 13px!important;
+  box-shadow:inset 0 0 0 5px #ffffffa8!important;
+}
+.hero:before{
+  content:'✦  WELCOME TO MY PERSONAL INTERNET  ✦'!important;
+  color:#7e91b2!important;
+  font:900 8px Arial,Helvetica,sans-serif!important;
+  letter-spacing:2px!important;
+  margin-bottom:18px!important;
+}
+.hero .hero-logo{
+  position:relative!important;
+  z-index:2!important;
+  display:block!important;
+  width:max-content!important;
+  max-width:100%!important;
+  margin:0!important;
+  font-family:Arial,Helvetica,sans-serif!important;
+  font-size:clamp(54px,9vw,88px)!important;
+  line-height:.95!important;
+  font-weight:1000!important;
+  font-style:italic!important;
+  letter-spacing:-5px!important;
+  color:#21e8f5!important;
+  -webkit-text-stroke:1.5px #fff!important;
+  text-shadow:3px 3px 0 #e31ba9,5px 5px 0 #253a98!important;
+}
+.hero .hero-logo span{
+  color:#fff36b!important;
+  font-size:.52em!important;
+  letter-spacing:-2px!important;
+  -webkit-text-stroke:.6px #fff!important;
+}
+.hero p{
+  max-width:460px!important;
+  margin:10px 0 12px!important;
+  padding:7px 9px!important;
+  background:#fffef0e8!important;
+  color:#42474b!important;
+  font:10px/1.5 Arial,Helvetica,sans-serif!important;
+}
+.hero button{
+  margin:2px 4px 0 0!important;
+  padding:8px 11px!important;
+  border:2px outset #fff!important;
+  border-radius:2px!important;
+  background:linear-gradient(#fff36b,#f5b9df 55%,#d6c4ff)!important;
+  color:#4e3988!important;
+  box-shadow:0 2px 0 #9a66a9!important;
+  font:900 9px Arial,Helvetica,sans-serif!important;
+  letter-spacing:.3px!important;
+}
+.hero button:hover{filter:brightness(1.06)!important}
+@media(max-width:520px){
+  .hero{min-height:190px!important;padding:25px 17px!important}
+  .hero .hero-logo{font-size:54px!important}
+}
+
 </style></head><body>
 <header><div class="brand">✦ MAYA'S MINI INTERNET ✦</div><div class="tiny">best viewed with a little sparkle · since whenever</div></header>
 <main>
-<section class="hero"><img class="image-sticker hero-left" src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=360&h=360&fit=crop" alt="blue ocean"><img class="image-sticker hero-right" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=360&h=360&fit=crop" alt="starry night sky"><span class="spark a">✧</span><span class="spark d">♡</span><h1>Maya</h1><p>personal notes, favorite things, music, memories & everything in between</p><button onclick="page('scrapbook')">read the scrapbook </button><button onclick="page('music')">visit the music journal </button></section>
+<section class="hero"><img class="image-sticker hero-left" src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=360&h=360&fit=crop" alt="blue ocean"><img class="image-sticker hero-right" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=360&h=360&fit=crop" alt="starry night sky"><span class="spark a">✧</span><span class="spark d">♡</span><div class="imaya-brand hero-logo">iMaya<span>.com</span></div><p>personal notes, favorite things, music, memories & everything in between</p><button onclick="page('scrapbook')">read the scrapbook </button><button onclick="page('music')">visit the music journal </button></section>
 <nav><button type="button" data-page="home">⌂ Home</button><button type="button" data-page="scrapbook"> Scrapbook</button><button type="button" data-page="profile">About me</button><button type="button" data-page="music">Music</button><button type="button" data-page="tv"> TV & Movies</button><button type="button" data-page="words">Word wall</button><button type="button" data-page="games"> Mini game</button></nav>
 <section class="page active" id="home"><div class="layout"><div>
 <div class="panel"><h2>✦ welcome to my internet</h2><p>Your own little portal. Add pictures and notes, make playlists, collect words, and decorate your pages.</p><div class="grid">
