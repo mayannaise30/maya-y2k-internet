@@ -662,36 +662,11 @@ input,textarea,select{font-size:14px;line-height:1.45}
 </div>
 
 
-<div class="panel"><h2>♡ FUZZBALL'S LITTLE WORLD</h2><p>Meet your tiny fuzzy friend! Keep it happy by feeding, washing, and tucking it in. Your progress saves on this device.</p>
-<div class="pet-shell">
- <div class="pet-top"><span>FUZZBALL.EXE</span><span>♡ PET CARE 2004</span></div>
- <div class="pet-stats" id="petStats"></div>
- <div class="pet-room" id="petRoom"><span class="pet-moon">🌙</span><div class="fuzzball" id="fuzzball"><i class="fuzz-eyes"></i><i class="fuzz-cheek"></i><i class="fuzz-mouth"></i></div><div class="pet-item cake" id="petCake" hidden draggable="false" aria-label="Drag cake to Fuzzball">🍰</div><div class="pet-item soap" id="petSoap" hidden draggable="false" aria-label="Drag soap over Fuzzball">🧼</div><div class="pet-item ball" id="petBall" hidden aria-label="Click bouncing ball">🏀</div></div>
- <div class="pet-message" id="petMessage">hi!! i'm fuzzball. wanna hang out? ✧</div>
- <div class="pet-actions">
-  <button onclick="petAction('feed')">🍰 FEED CAKE</button>
-  <button onclick="petAction('wash')">🫧 WASH</button>
-  <button onclick="petAction('sleep')">🌙 SLEEP</button>
-  <button onclick="petAction('play')">🎀 PLAY</button>
-  <button onclick="petAction('pet')">♡ GIVE LOVE</button>
- </div>
- <div class="tiny" style="text-align:center;margin-top:9px">TIP: fuzzball needs a little bit of everything ♡</div>
-</div></div>
 <div class="panel"><h2>✦ PIXEL PONG</h2><p>Classic arcade pong with a frosty Y2K computer-lab look. Move your paddle with your mouse, finger, or the ↑ and ↓ keys.</p>
 <div class="pong-wrap"><div class="pong-hud"><span>PLAYER <b id="pongPlayer">0</b></span><span>PIXEL PONG.EXE</span><span>CPU <b id="pongCpu">0</b></span></div><canvas id="pongCanvas" width="640" height="360" aria-label="Pixel Pong game"></canvas><div class="pong-hud"><span id="pongStatus">READY</span><span>FIRST TO 7 WINS</span></div></div>
 <div style="text-align:center;margin-top:9px"><button onclick="pongStart()">▶ START / RESUME</button><button onclick="pongReset()">↻ NEW GAME</button></div>
 </div>
 
-<div class="panel"><h2>♡ Y2K DRESS-UP STUDIO</h2><p>Style your own little 2000s icon! Tap the buttons to switch hairstyles, outfits, shoes, and accessories.</p>
- <div class="new-game-shell"><div class="new-game-top"><span>FASHION.exe</span><span>✧ YOUR STYLE, YOUR RULES ✧</span></div>
-  <div class="dress-stage"><div><div class="dress-doll" id="dressDoll"><div id="dressHair">👩🏻‍🎤</div><div id="dressOutfit">👚</div><div id="dressShoes">👢</div><div id="dressAccessory">🕶️</div></div><div class="dress-label" id="dressCaption">Y2K IT GIRL ✦</div></div></div>
-  <div class="dress-controls">
-   <div class="dress-option"><b>HAIR / LOOK</b><span id="dressHairName">Pop star</span><br><button onclick="dressCycle('hair',-1)">◀</button><button onclick="dressCycle('hair',1)">▶</button></div>
-   <div class="dress-option"><b>OUTFIT</b><span id="dressOutfitName">Baby tee</span><br><button onclick="dressCycle('outfit',-1)">◀</button><button onclick="dressCycle('outfit',1)">▶</button></div>
-   <div class="dress-option"><b>SHOES</b><span id="dressShoesName">Platform boots</span><br><button onclick="dressCycle('shoes',-1)">◀</button><button onclick="dressCycle('shoes',1)">▶</button></div>
-   <div class="dress-option"><b>ACCESSORY</b><span id="dressAccessoryName">Shades</span><br><button onclick="dressCycle('accessory',-1)">◀</button><button onclick="dressCycle('accessory',1)">▶</button></div>
-  </div><div style="text-align:center;margin-top:9px"><button onclick="dressRandom()">✧ RANDOM LOOK</button><button onclick="dressReset()">↻ RESET STYLE</button></div>
- </div></div>
 <div class="panel"><h2>🔨 WHACK-A-MOLE</h2><p>Tap the mole whenever it pops up! You have 30 seconds to get as many points as you can.</p>
  <div class="new-game-shell"><div class="new-game-top"><span>MOLE POP.EXE</span><span>30 SECOND CHALLENGE</span></div>
   <div class="mole-hud"><span>TIME: <b id="moleTime">30</b>s</span><span>SCORE: <b id="moleScore">0</b></span><span>BEST: <b id="moleBest">0</b></span></div>
@@ -699,24 +674,6 @@ input,textarea,select{font-size:14px;line-height:1.45}
   <div class="mole-hud"><span id="moleStatus">READY TO PLAY</span><span>✦ TAP THE MOLE ✦</span></div>
   <div style="text-align:center;margin-top:9px"><button onclick="moleStart()">▶ START</button><button onclick="moleReset()">↻ RESET</button></div>
  </div></div>
-<div class="panel"><h2>🐍 SNAKE</h2><p>Collect the little stars, grow longer, and don't bump into the walls or yourself. Use arrow keys, WASD, or the touch controls.</p>
- <div class="new-game-shell"><div class="new-game-top"><span>SNAKE.exe</span><span>PIXEL ARCADE CLASSIC</span></div>
-  <div class="snake-hud"><span>SCORE: <b id="snakeScore">0</b></span><span>BEST: <b id="snakeBest">0</b></span><span id="snakeStatus">READY</span></div>
-  <canvas id="snakeCanvas" width="480" height="360" aria-label="Snake game board"></canvas>
-  <div class="snake-controls"><span></span><button onclick="snakeTurn('up')">▲</button><span></span><button onclick="snakeTurn('left')">◀</button><button onclick="snakeTurn('down')">▼</button><button onclick="snakeTurn('right')">▶</button></div>
-  <div style="text-align:center"><button onclick="snakeStart()">▶ START / RESUME</button><button onclick="snakeReset()">↻ NEW GAME</button></div>
- </div></div>
-
-<div class="panel"><h2>♠ CRAZY EIGHTS</h2><p>A classic card game! Play against the computer: match the top card by suit or number. Eights are wild, so you can change the suit.</p>
-<div class="c8-table">
- <div class="c8-hud"><span>YOU: <b id="c8YouCount">0</b> cards</span><span>CRAZY EIGHTS.EXE</span><span>CPU: <b id="c8CpuCount">0</b> cards</span></div>
- <div class="c8-opponent"><div class="c8-opponent-label">🤖 COMPUTER'S HAND <span id="c8CpuStatus">waiting...</span></div><div class="c8-opponent-cards" id="c8CpuHand"></div></div>
- <div class="c8-center"><div class="c8-pile"><div>DRAW PILE</div><button class="c8-card back" onclick="c8Draw()" aria-label="Draw a card">✦</button><div id="c8DeckCount">0 left</div></div><div class="c8-pile"><div>PLAY THIS</div><div id="c8Discard" class="c8-card">?</div><div id="c8SuitLabel">SUIT: —</div></div></div>
- <div class="c8-note" id="c8Message">Press NEW GAME to start!</div>
- <div class="c8-suits" id="c8SuitChoices" style="display:none;text-align:center">Choose a suit: <button onclick="c8Choose('♠')">♠</button><button onclick="c8Choose('♥')">♥</button><button onclick="c8Choose('♦')">♦</button><button onclick="c8Choose('♣')">♣</button></div>
- <div><b style="font:12px monospace">YOUR CARDS — click one to play</b><div class="c8-hand" id="c8Hand"></div></div>
- <div class="c8-actions"><button onclick="c8New()">▶ NEW GAME</button><button onclick="c8Draw()">＋ DRAW CARD</button><button onclick="c8Pass()">PASS TURN</button></div>
-</div></div>
 </section>
 <footer>made of daydreams, pixels & icy blue glitter ✧<br><button onclick="backup()">export my data</button><button onclick="resetSite()">reset saved site data</button><p>Your edits are saved in this browser. Photos stay local to this browser/device.</p></footer>
 </main><div id="toast"></div>
@@ -850,66 +807,6 @@ function birdLoop(){
 document.addEventListener('keydown',e=>{if(e.code==='Space'&&document.getElementById('games')?.classList.contains('active')){e.preventDefault();birdFlap()}});
 document.addEventListener('DOMContentLoaded',()=>{const c=document.getElementById('birdCanvas');if(c){c.addEventListener('pointerdown',e=>{e.preventDefault();birdFlap()});birdReset()}});
 
-/* Fuzzball virtual pet */
-const petDefaults={hunger:78,clean:82,energy:75,happy:80};
-let pet={...petDefaults,...(D.pet||{})};
-function petSave(){D.pet=pet;save()}
-function petRender(){
- const labels=[['hunger','FULLNESS'],['clean','CLEAN'],['energy','ENERGY'],['happy','HAPPINESS']];
- document.getElementById('petStats').innerHTML=labels.map(([k,l])=>'<div class="pet-stat">'+l+' <b>'+Math.round(pet[k])+'%</b><div class="pet-meter"><i style="width:'+Math.max(0,Math.min(100,pet[k]))+'%"></i></div></div>').join('');
- const sleepy=pet.energy<22;document.getElementById('fuzzball').style.filter=pet.clean<20?'hue-rotate(35deg) saturate(.7)':sleepy?'brightness(.85)':'none';
-}
-let petSleeping=false,petBallFrame=0;
-function petAction(action){
- const m=document.getElementById('petMessage'),room=document.getElementById('petRoom');
- if(action==='pet'){pet.happy=Math.min(100,pet.happy+12);pet.energy=Math.max(0,pet.energy-2);document.getElementById('fuzzball').classList.remove('pet-loved');void document.getElementById('fuzzball').offsetWidth;document.getElementById('fuzzball').classList.add('pet-loved');m.textContent='Fuzzball is purring!! ♡ thanks for the cuddles!';}
- if(action==='feed'){petCake.hidden=false;petSoap.hidden=true;petBall.hidden=true;petBallStop();petCake.style.left='12px';petCake.style.top='auto';petCake.style.bottom='12px';m.textContent='Drag the cake onto Fuzzball for a yummy treat! 🍰'}
- if(action==='wash'){petSoap.hidden=false;petCake.hidden=true;petBall.hidden=true;petBallStop();petSoap.style.left='12px';petSoap.style.top='auto';petSoap.style.bottom='12px';m.textContent='Drag the soap over Fuzzball to give them a bubbly bath! 🧼'}
- if(action==='sleep'){petSleeping=!petSleeping;room.classList.toggle('sleeping',petSleeping);petCake.hidden=true;petSoap.hidden=true;petBall.hidden=true;petBallStop();if(petSleeping){pet.energy=Math.min(100,pet.energy+32);pet.happy=Math.min(100,pet.happy+3);m.textContent='shhh... fuzzball is dreaming under the moon ♡'}else{m.textContent='good morning, fuzzball!! ✧'}}
- if(action==='play'){if(pet.energy<12){m.textContent='I am too sleepy to play... let me nap first 🌙'}else{petSleeping=false;room.classList.remove('sleeping');petCake.hidden=true;petSoap.hidden=true;petBall.hidden=false;petBall.style.left='48%';petBall.style.top='15px';petBallStart();pet.happy=Math.min(100,pet.happy+18);pet.energy=Math.max(0,pet.energy-12);pet.hunger=Math.max(0,pet.hunger-5);m.textContent='Click the ball and watch it bounce around! 🎾'}}
- petSave();petRender();
-}
-function petBallStart(){if(petBallFrame)return;const ball=document.getElementById('petBall'),room=document.getElementById('petRoom');let x=room.clientWidth*.48,y=18,vx=2.7,vy=2.2;const tick=()=>{if(ball.hidden||!room.classList.contains('pet-ball-active')){petBallFrame=0;return}x+=vx;y+=vy;if(x<0||x>room.clientWidth-42)vx*=-1;if(y<0||y>room.clientHeight-42)vy*=-1;ball.style.left=x+'px';ball.style.top=y+'px';petBallFrame=requestAnimationFrame(tick)};room.classList.add('pet-ball-active');petBallFrame=requestAnimationFrame(tick)}
-function petBallStop(){document.getElementById('petRoom')?.classList.remove('pet-ball-active');if(petBallFrame)cancelAnimationFrame(petBallFrame);petBallFrame=0}
-function petDragSetup(id,kind){
- const item=document.getElementById(id),room=document.getElementById('petRoom');
- let dragging=false,offsetX=0,offsetY=0;
- item.addEventListener('pointerdown',e=>{
-  if(item.hidden)return;
-  dragging=true;item.setPointerCapture(e.pointerId);
-  const r=item.getBoundingClientRect();offsetX=e.clientX-r.left;offsetY=e.clientY-r.top;e.preventDefault();
- });
- item.addEventListener('pointermove',e=>{
-  if(!dragging)return;
-  const r=room.getBoundingClientRect();
-  item.style.left=Math.max(0,Math.min(r.width-item.offsetWidth,e.clientX-r.left-offsetX))+'px';
-  item.style.top=Math.max(0,Math.min(r.height-item.offsetHeight,e.clientY-r.top-offsetY))+'px';
-  item.style.bottom='auto';
- });
- item.addEventListener('pointerup',()=>{
-  if(!dragging)return;dragging=false;
-  const a=item.getBoundingClientRect(),b=document.getElementById('fuzzball').getBoundingClientRect();
-  if(a.right>b.left+12&&a.left<b.right-12&&a.bottom>b.top+8&&a.top<b.bottom-8){
-   if(kind==='cake'){
-    pet.hunger=Math.min(100,pet.hunger+22);pet.happy=Math.min(100,pet.happy+7);
-    document.getElementById('petMessage').textContent='nom nom!! fuzzball loved the cake!! 🍰';
-   }else{
-    pet.clean=Math.min(100,pet.clean+28);pet.happy=Math.min(100,pet.happy+5);
-    document.getElementById('petMessage').textContent='all clean and extra fluffy!! 🫧';
-   }
-   item.hidden=true;petSave();petRender();
-  }
- });
-}
-function petInitInteractions(){
- petDragSetup('petCake','cake');petDragSetup('petSoap','soap');
- const ball=document.getElementById('petBall'),fuzz=document.getElementById('fuzzball');
- ball.addEventListener('click',()=>{if(ball.hidden)return;pet.happy=Math.min(100,pet.happy+5);pet.energy=Math.max(0,pet.energy-1);petSave();petRender();ball.style.transform='scale(1.4) rotate(25deg)';setTimeout(()=>ball.style.transform='',180);document.getElementById('petMessage').textContent='boop!! Fuzzball caught the ball! 🏀'});
- fuzz.addEventListener('click',()=>{if(petSleeping){document.getElementById('petMessage').textContent='shhh... Fuzzball is sleeping 🌙';return}pet.happy=Math.min(100,pet.happy+3);petSave();petRender();fuzz.classList.remove('pet-loved');void fuzz.offsetWidth;fuzz.classList.add('pet-loved');document.getElementById('petMessage').textContent='♡ *happy fuzzy noises*'});
-}
-
-function petTick(){pet.hunger=Math.max(0,pet.hunger-1);pet.clean=Math.max(0,pet.clean-.55);pet.energy=Math.max(0,pet.energy-.45);pet.happy=Math.max(0,pet.happy-.35);petSave();petRender()}
-setInterval(()=>{if(document.getElementById('petStats'))petTick()},60000);
 /* Pixel Pong */
 let pong={running:false,player:0,cpu:0,ballX:320,ballY:180,vx:4,vy:2.5,paddle:140,raf:0};
 function pongDraw(){
@@ -935,41 +832,12 @@ function pongLoop(){
 function pongServe(dir){pong.ballX=320;pong.ballY=180;pong.vx=4*dir;pong.vy=(Math.random()*4-2)||2}
 function pongMove(y){pong.paddle=Math.max(0,Math.min(282,y-39));pongDraw()}
 document.addEventListener('keydown',e=>{if(document.getElementById('games')?.classList.contains('active')){if(e.key==='ArrowUp'){e.preventDefault();pongMove(pong.paddle-22)}if(e.key==='ArrowDown'){e.preventDefault();pongMove(pong.paddle+22)}}});
-document.addEventListener('DOMContentLoaded',()=>{const c=document.getElementById('pongCanvas');if(c){c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();pongMove((e.clientY-r.top)*360/r.height)});c.addEventListener('pointerdown',e=>{const r=c.getBoundingClientRect();pongMove((e.clientY-r.top)*360/r.height)});pongReset()}petInitInteractions()});
+document.addEventListener('DOMContentLoaded',()=>{const c=document.getElementById('pongCanvas');if(c){c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();pongMove((e.clientY-r.top)*360/r.height)});c.addEventListener('pointerdown',e=>{const r=c.getBoundingClientRect();pongMove((e.clientY-r.top)*360/r.height)});pongReset()}});
 
 render();
 renderMusicPlaylist();
-if(document.getElementById('petStats'))petRender();
+
 if(document.getElementById('pongCanvas'))pongDraw();
-/* Crazy Eights */
-const c8Suits=['♠','♥','♦','♣'],c8Ranks=['A','2','3','4','5','6','7','8','9','10','J','Q','K'];
-let c8={deck:[],hand:[],cpu:[],top:null,suit:'',turn:'you',started:false,over:false,choosing:false};
-function c8Shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a}
-function c8New(){let d=c8Shuffle(c8Suits.flatMap(s=>c8Ranks.map(r=>({s,r}))));c8={deck:d,hand:[],cpu:[],top:null,suit:'',turn:'you',started:true,over:false,choosing:false};c8DiscardStack=[];for(let i=0;i<7;i++){c8.hand.push(c8.deck.pop());c8.cpu.push(c8.deck.pop())}c8.top=c8.deck.pop();c8.suit=c8.top.r==='8'?c8Suits[Math.random()*4|0]:c8.top.s;c8Render();c8Say('Your turn! Match the suit or number. Eights can be played anytime.')}
-function c8Playable(card){return card.r==='8'||card.s===c8.suit||card.r===c8.top.r}
-function c8Red(s){return s==='♥'||s==='♦'}
-function c8CardHTML(card,back=false){return '<span class="c8-card '+(back?'back':c8Red(card.s)?'red':'')+'">'+(back?'✦':card.r+card.s)+'</span>'}
-function c8Render(){if(!document.getElementById('c8Hand'))return;document.getElementById('c8YouCount').textContent=c8.hand.length;document.getElementById('c8CpuCount').textContent=c8.cpu.length;document.getElementById('c8DeckCount').textContent=c8.deck.length+' left';document.getElementById('c8CpuHand').innerHTML=c8.cpu.map(()=>c8CardHTML(null,true)).join('');document.getElementById('c8CpuStatus').textContent=!c8.started?'waiting...':c8.over?'round over':c8.turn==='cpu'?'thinking...':'your turn';document.getElementById('c8Discard').className='c8-card '+(c8Red(c8.top?.s)?'red':'');document.getElementById('c8Discard').textContent=c8.top?c8.top.r+c8.top.s:'?';document.getElementById('c8SuitLabel').textContent='SUIT: '+(c8.suit||'—');document.getElementById('c8Hand').innerHTML=c8.hand.map((card,i)=>'<button '+(c8.turn!=='you'||c8.over||c8.choosing?'disabled':'')+' onclick="c8Play('+i+')">'+c8CardHTML(card)+'</button>').join('');document.getElementById('c8SuitChoices').style.display=c8.choosing?'block':'none'}
-function c8Say(t){document.getElementById('c8Message').textContent=t}
-function c8Recycle(){if(c8.deck.length||!c8.top)return;let old=c8.top;c8.deck=c8Shuffle(c8DiscardStack||[]);c8DiscardStack=[];c8.top=old}
-let c8DiscardStack=[];
-function c8Take(){if(!c8.deck.length&&c8DiscardStack.length){c8.deck=c8Shuffle(c8DiscardStack);c8DiscardStack=[]}return c8.deck.pop()||null}
-function c8Draw(){if(!c8.started||c8.over||c8.turn!=='you'||c8.choosing)return;let card=c8Take();if(!card){c8Say('No cards left to draw. Try PASS TURN.');return}c8.hand.push(card);c8Render();if(c8Playable(card))c8Say('You drew '+card.r+card.s+'. You can play it or pass.');else{c8Say('You drew '+card.r+card.s+'. No match — pass your turn.');} }
-function c8Play(i){if(!c8.started||c8.over||c8.turn!=='you'||c8.choosing)return;let card=c8.hand[i];if(!c8Playable(card))return;c8.hand.splice(i,1);c8DiscardStack.push(c8.top);c8.top=card;if(card.r==='8'){c8.choosing=true;c8Render();c8Say('Wild card! Choose the next suit.');return}c8AfterPlay('you')}
-function c8Choose(s){if(!c8.choosing)return;c8.suit=s;c8.choosing=false;c8AfterPlay('you')}
-function c8AfterPlay(who){if(c8.hand.length===0&&who==='you'){c8.over=true;c8Render();c8Say('YOU WIN!! ✨ You got rid of every card!');return}if(c8.cpu.length===0&&who==='cpu'){c8.over=true;c8Render();c8Say('CPU wins this round — play again?');return}if(who==='you'){c8.turn='cpu';c8Render();setTimeout(c8CpuTurn,650)}else{c8.turn='you';c8Render();c8Say('Your turn! Match '+c8.suit+' or '+c8.top.r+'.')}}
-function c8Pass(){if(!c8.started||c8.over||c8.turn!=='you'||c8.choosing)return;c8.turn='cpu';c8Render();c8Say('You passed. CPU turn...');setTimeout(c8CpuTurn,500)}
-function c8CpuTurn(){if(c8.over)return;let i=c8.cpu.findIndex(c=>c8Playable(c));if(i<0){let c=c8Take();if(c){c8.cpu.push(c);if(c8Playable(c))i=c8.cpu.length-1}}if(i>=0){let card=c8.cpu.splice(i,1)[0];c8DiscardStack.push(c8.top);c8.top=card;if(card.r==='8'){let counts={};c8.cpu.forEach(c=>counts[c.s]=(counts[c.s]||0)+1);c8.suit=Object.keys(counts).sort((a,b)=>(counts[b]||0)-(counts[a]||0))[0]||c8Suits[Math.random()*4|0]}else c8.suit=card.s;c8Say('CPU played '+card.r+card.s+(card.r==='8'?' and changed suit to '+c8.suit+'.':'.'))}else c8Say('CPU has no match and passes.');c8AfterPlay('cpu')}
-
-/* Y2K dress-up */
-const dressSets={hair:[['👩🏻‍🎤','Pop star'],['👩🏽‍🦱','Curly cutie'],['👱🏻‍♀️','Blonde bombshell'],['👩🏾‍🦰','Copper glam'],['👩🏻','Sleek style']],outfit:[['👚','Baby tee'],['👗','Party dress'],['🧥','Denim jacket'],['👕','Graphic tee'],['🩱','Pink pop look']],shoes:[['👢','Platform boots'],['👟','Chunky sneakers'],['👠','Glam heels'],['🥿','Cute flats']],accessory:[['🕶️','Shades'],['💿','CD bag'],['🎀','Big bow'],['💎','Bling'],['👜','Mini purse']]};
-let dressState={hair:0,outfit:0,shoes:0,accessory:0};
-function dressRender(){for(const k of Object.keys(dressSets)){const item=dressSets[k][dressState[k]],name=document.getElementById('dress'+k[0].toUpperCase()+k.slice(1)+'Name');if(name)name.textContent=item[1];const target=document.getElementById('dress'+k[0].toUpperCase()+k.slice(1));if(target)target.textContent=item[0]}document.getElementById('dressCaption').textContent=dressSets.hair[dressState.hair][1].toUpperCase()+' ✦ '+dressSets.outfit[dressState.outfit][1].toUpperCase()}
-function dressCycle(k,dir){dressState[k]=(dressState[k]+dir+dressSets[k].length)%dressSets[k].length;dressRender()}
-function dressRandom(){Object.keys(dressSets).forEach(k=>dressState[k]=Math.random()*dressSets[k].length|0);dressRender()}
-function dressReset(){Object.keys(dressState).forEach(k=>dressState[k]=0);dressRender()}
-dressRender();
-
 /* Whack-a-mole */
 let mole={score:0,time:30,active:-1,playing:false,timer:0,pop:0,best:Number(localStorage.getItem('moleBest')||0)};
 function moleRender(){document.getElementById('moleScore').textContent=mole.score;document.getElementById('moleTime').textContent=mole.time;document.getElementById('moleBest').textContent=mole.best;for(let i=0;i<9;i++){const b=document.getElementById('mole'+i);b.textContent=i===mole.active?'🐹':'·';b.setAttribute('aria-label',i===mole.active?'Whack the mole':'Empty mole hole')}}
@@ -979,18 +847,6 @@ function moleStop(){mole.playing=false;clearInterval(mole.timer);clearInterval(m
 function moleStart(){if(mole.playing)return;moleReset();mole.playing=true;document.getElementById('moleStatus').textContent='GO GO GO!';molePop();mole.timer=setInterval(()=>{mole.time--;moleRender();if(mole.time<=0)moleStop()},1000);mole.pop=setInterval(molePop,720)}
 function moleReset(){clearInterval(mole.timer);clearInterval(mole.pop);mole.playing=false;mole.score=0;mole.time=30;mole.active=-1;document.getElementById('moleStatus').textContent='READY TO PLAY';moleRender()}
 moleRender();
-
-/* Snake */
-let snake={body:[{x:10,y:9},{x:9,y:9},{x:8,y:9}],dir:'right',next:'right',food:{x:15,y:9},score:0,playing:false,over:false,timer:0,best:Number(localStorage.getItem('snakeBest')||0)};
-function snakeFood(){let p;do{p={x:Math.random()*24|0,y:Math.random()*18|0}}while(snake.body.some(s=>s.x===p.x&&s.y===p.y));snake.food=p}
-function snakeDraw(){const c=document.getElementById('snakeCanvas');if(!c)return;const x=c.getContext('2d');x.fillStyle='#172b49';x.fillRect(0,0,480,360);x.strokeStyle='#294367';for(let i=0;i<=24;i++){x.beginPath();x.moveTo(i*20,0);x.lineTo(i*20,360);x.stroke()}for(let i=0;i<=18;i++){x.beginPath();x.moveTo(0,i*20);x.lineTo(480,i*20);x.stroke()}x.fillStyle='#f0cf65';x.fillRect(snake.food.x*20+3,snake.food.y*20+3,14,14);snake.body.forEach((p,i)=>{x.fillStyle=i===0?'#d6df84':'#8fb1d9';x.fillRect(p.x*20+2,p.y*20+2,16,16)});if(!snake.playing){x.fillStyle='#fff';x.textAlign='center';x.font='bold 19px Arial';x.fillText(snake.over?'GAME OVER':'SNAKE',240,160);x.font='12px Arial';x.fillText(snake.over?'Press NEW GAME to try again':'Press START to play',240,184)}}
-function snakeHud(){document.getElementById('snakeScore').textContent=snake.score;document.getElementById('snakeBest').textContent=snake.best;document.getElementById('snakeStatus').textContent=snake.over?'GAME OVER':snake.playing?'PLAYING':'READY'}
-function snakeReset(){clearInterval(snake.timer);snake={...snake,body:[{x:10,y:9},{x:9,y:9},{x:8,y:9}],dir:'right',next:'right',food:{x:15,y:9},score:0,playing:false,over:false,timer:0};snakeHud();snakeDraw()}
-function snakeStart(){if(snake.playing)return;if(snake.over)snakeReset();snake.playing=true;snakeHud();snakeDraw();snake.timer=setInterval(snakeStep,125)}
-function snakeTurn(d){const opposite={up:'down',down:'up',left:'right',right:'left'};if(opposite[d]!==snake.dir)snake.next=d}
-function snakeStep(){if(!snake.playing)return;snake.dir=snake.next;const head={...snake.body[0]};if(snake.dir==='up')head.y--;if(snake.dir==='down')head.y++;if(snake.dir==='left')head.x--;if(snake.dir==='right')head.x++;const eating=head.x===snake.food.x&&head.y===snake.food.y;const check= eating?snake.body:snake.body.slice(0,-1);if(head.x<0||head.x>=24||head.y<0||head.y>=18||check.some(p=>p.x===head.x&&p.y===head.y)){snake.playing=false;snake.over=true;clearInterval(snake.timer);if(snake.score>snake.best){snake.best=snake.score;localStorage.setItem('snakeBest',snake.best)}snakeHud();snakeDraw();return}snake.body.unshift(head);if(eating){snake.score++;snakeFood()}else snake.body.pop();snakeHud();snakeDraw()}
-document.addEventListener('keydown',e=>{if(!document.getElementById('games')?.classList.contains('active'))return;const map={ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right'};const d=map[e.key];if(d){e.preventDefault();snakeTurn(d)}});
-snakeHud();snakeDraw();
 
 </script>
 <script>
