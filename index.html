@@ -895,6 +895,167 @@ input,textarea,select{font-size:14px;line-height:1.45}
   .imaya-portal .imaya-brand{font-size:43px!important}
 }
 
+
+/* Matching iMaya.com Y2K portal styling across the other pages */
+.page:not(#tv){
+  position:relative;
+  margin:14px auto 20px!important;
+  padding:10px!important;
+  max-width:1120px;
+  border:4px solid #fff!important;
+  outline:2px solid #9ca7c5!important;
+  border-radius:12px!important;
+  background:
+    repeating-linear-gradient(118deg,transparent 0 72px,#ffcf4b22 73px 76px,transparent 77px 145px),
+    linear-gradient(135deg,#ffbd39 0%,#ff9827 58%,#f36b31 100%)!important;
+  box-shadow:0 5px 0 #8a79b4,0 9px 20px #182b5930!important;
+  font-family:Arial,Helvetica,sans-serif!important;
+  color:#27365d!important;
+}
+.page:not(#tv)::before{
+  display:block;
+  content:'✦  WELCOME TO iMAYA.COM  ✦  YOUR PERSONAL INTERNET  ✦';
+  margin:-10px -10px 10px;
+  padding:6px 10px;
+  background:linear-gradient(90deg,#347de9 0%,#8521c7 48%,#d91eaa 78%,#ef6680 100%);
+  border-bottom:3px ridge #fff;
+  color:#fff;
+  font:900 9px Arial,Helvetica,sans-serif;
+  letter-spacing:.7px;
+  text-shadow:1px 1px #51318a;
+}
+.page:not(#tv) .panel{
+  background:linear-gradient(180deg,#fff 0%,#f7f8ff 100%)!important;
+  border:2px solid #fff!important;
+  outline:1px solid #9f91c5!important;
+  border-radius:6px!important;
+  box-shadow:0 3px 0 #bd7db6,0 5px 10px #563d7630!important;
+  padding:12px!important;
+}
+.page:not(#tv) .panel h2{
+  margin:-12px -12px 10px!important;
+  padding:8px 10px!important;
+  background:linear-gradient(90deg,#f5dafa,#e3eaff 60%,#fff2b7)!important;
+  border-bottom:2px solid #fff!important;
+  color:#51418b!important;
+  font:900 13px Arial,Helvetica,sans-serif!important;
+  letter-spacing:.25px!important;
+  text-shadow:1px 1px #fff!important;
+}
+.page:not(#tv) p,.page:not(#tv) label{
+  color:#5d6482!important;
+  font:10px/1.5 Arial,Helvetica,sans-serif!important;
+}
+.page:not(#tv) input:not([type=file]),.page:not(#tv) textarea,.page:not(#tv) select{
+  border:1px solid #b9acd5!important;
+  border-radius:3px!important;
+  background:#fff!important;
+  color:#3f3b70!important;
+  font:10px Arial,Helvetica,sans-serif!important;
+  box-shadow:inset 0 1px 3px #9e8bb522!important;
+}
+.page:not(#tv) button{
+  border:2px outset #fff!important;
+  border-radius:3px!important;
+  background:linear-gradient(#fff36b,#f5b9df 55%,#d6c4ff)!important;
+  color:#4e3988!important;
+  font:900 9px Arial,Helvetica,sans-serif!important;
+  letter-spacing:.2px!important;
+  box-shadow:0 2px 0 #9a66a9!important;
+}
+.page:not(#tv) button:hover{filter:brightness(1.05) saturate(1.12)!important}
+.page:not(#tv) .tile{
+  border:1px solid #cbb4e2!important;
+  border-radius:5px!important;
+  background:linear-gradient(135deg,#fff,#eef1ff)!important;
+  box-shadow:0 2px 0 #d6c3e7!important;
+  color:#51418b!important;
+}
+.page:not(#tv) .tile strong{
+  color:#51418b!important;
+  font:900 10px Arial,Helvetica,sans-serif!important;
+}
+.page:not(#tv) .tile small{color:#7a718c!important;font:8px Arial,Helvetica,sans-serif!important}
+.page:not(#tv) .quote,.page:not(#tv) .window,.page:not(#tv) .word{
+  border:1px solid #d2b5e7!important;
+  border-radius:4px!important;
+  background:linear-gradient(135deg,#fff,#f5eaff)!important;
+  color:#59428d!important;
+  box-shadow:0 2px 0 #d6c3e7!important;
+}
+.page:not(#tv) .sticker{
+  border:1px dashed #d84a9d!important;
+  border-radius:3px!important;
+  background:#fff16b!important;
+  color:#5a3b8c!important;
+  font:900 9px Arial,Helvetica,sans-serif!important;
+}
+/* Home portal cards */
+#home .layout{gap:10px!important}
+#home .layout aside .panel h2{background:linear-gradient(90deg,#d7f5f4,#e5e8ff)!important}
+#home .tile[onclick]{cursor:pointer;transition:transform .15s ease}
+#home .tile[onclick]:hover{transform:translateY(-3px) rotate(-1deg)}
+/* Scrapbook photo-board styling */
+#scrapbook #photos{gap:10px!important}
+#scrapbook #photos>*{border:5px solid #fff!important;outline:1px solid #d5b6e7!important;box-shadow:0 3px 0 #b77db4!important}
+#scrapbook .sticker{display:inline-block;margin:4px}
+/* About-me profile */
+#profile .cover{border:4px solid #fff!important;border-radius:4px!important;box-shadow:0 3px 0 #c17bb8!important}
+#profile .quote{font:12px/1.4 Arial,Helvetica,sans-serif!important}
+/* Music desktop - keep player and playlist controls intact, recolor the window */
+#music .music-intro h2{background:linear-gradient(90deg,#f5dafa,#e3eaff)!important}
+#music .wmp-window{
+  border:4px ridge #f7e95c!important;
+  border-radius:5px!important;
+  background:#273d8e!important;
+  box-shadow:0 4px 0 #70458b,0 6px 12px #382a6733!important;
+}
+#music .wmp-titlebar{background:linear-gradient(90deg,#367de9,#8b20c6,#d51eaa)!important;color:#fff!important;font:900 10px Arial,sans-serif!important}
+#music .wmp-menubar{background:#f8e9ff!important;color:#4f3989!important;font:9px Arial,sans-serif!important}
+#music .wmp-screen{border-color:#f5e66a!important}
+#music .wmp-status,#music .playlist-title{
+  background:linear-gradient(90deg,#e4eaff,#f8dff4)!important;
+  color:#4f3989!important;
+  font:900 9px Arial,sans-serif!important;
+}
+#music .music-artist{
+  background:linear-gradient(#fff,#e9eaff)!important;
+  border:2px outset #fff!important;
+  border-radius:4px!important;
+  color:#51418b!important;
+}
+#music .music-artist strong{font:900 10px Arial,sans-serif!important}
+#music .music-artist small{font:8px Arial,sans-serif!important;color:#77718d!important}
+#music .music-lower{gap:10px!important}
+/* Word wall */
+#words #wordGrid{gap:8px!important}
+#words .word{min-height:68px;padding:10px!important}
+#words .word b{color:#8b24b5!important;font:900 11px Arial,sans-serif!important}
+/* Mini arcade */
+#games .pixel-game-window,#games .pong-wrap,#games .new-game-shell{
+  border:4px ridge #f5e66a!important;
+  border-radius:5px!important;
+  box-shadow:0 4px 0 #70458b!important;
+  overflow:hidden!important;
+}
+#games .pixel-game-title,#games .new-game-top{
+  background:linear-gradient(90deg,#347de9,#8422c4,#d51eaa)!important;
+  color:#fff!important;
+  font:900 10px Arial,sans-serif!important;
+}
+#games .pixel-game-footer,#games .pong-hud,#games .mole-hud{
+  background:linear-gradient(90deg,#e4eaff,#f8dff4)!important;
+  color:#51418b!important;
+  font:900 9px Arial,sans-serif!important;
+}
+#games .bird-actions{display:flex;flex-wrap:wrap;gap:6px}
+@media(max-width:720px){
+  .page:not(#tv){margin:9px auto 15px!important;padding:7px!important}
+  .page:not(#tv)::before{margin:-7px -7px 8px;font-size:8px}
+  .page:not(#tv) .panel{padding:10px!important}
+  .page:not(#tv) .panel h2{margin:-10px -10px 9px!important}
+}
+
 </style></head><body>
 <header><div class="brand">✦ MAYA'S MINI INTERNET ✦</div><div class="tiny">best viewed with a little sparkle · since whenever</div></header>
 <main>
